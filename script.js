@@ -26,12 +26,12 @@ if(initial && document.getElementById(initial)) showPage(initial);
 const projectImages = {
   "al-meera": [
     "assets/projects/Al Meera Outlets/Picture36.jpg",
-    "assets/projects/Al Meera Outlets/Picture37.jpg",
-    "assets/projects/Al Meera Outlets/Picture38.jpg",
-    "assets/projects/Al Meera Outlets/Picture39.jpg",
-    "assets/projects/Al Meera Outlets/Picture40.jpg",
-    "assets/projects/Al Meera Outlets/Picture41.jpg",
-    "assets/projects/Al Meera Outlets/Picture42.jpg"
+    "assets/projects/Al Meera Outlets/Picture37.png",
+    "assets/projects/Al Meera Outlets/Picture38.png",
+    "assets/projects/Al Meera Outlets/Picture39.png",
+    "assets/projects/Al Meera Outlets/Picture40.png",
+    "assets/projects/Al Meera Outlets/Picture41.png",
+    "assets/projects/Al Meera Outlets/Picture42.png"
   ]
 };
 
