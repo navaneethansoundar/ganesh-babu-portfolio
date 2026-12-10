@@ -609,7 +609,7 @@ a {
 .download {
   margin-top: 38px;
 }*/
-css
+
 .contact-items {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
