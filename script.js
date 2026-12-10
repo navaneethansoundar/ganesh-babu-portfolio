@@ -73,12 +73,12 @@ const projectImages = {
   ],
 
   "ilmi": [
-  "assets/projects/ILMI Science Discovery & Innovation Centre/Picture11.png",
-  "assets/projects/ILMI Science Discovery & Innovation Centre/Picture12.png",
-  "assets/projects/ILMI Science Discovery & Innovation Centre/Picture13.png",
-  "assets/projects/ILMI Science Discovery & Innovation Centre/Picture14.png",
-  "assets/projects/ILMI Science Discovery & Innovation Centre/Picture15.png",
-  "assets/projects/ILMI Science Discovery & Innovation Centre/Picture16.png"
+  "assets/projects/ILMI Science Discovery & Innovation Centre - Misk City/Picture11.png",
+  "assets/projects/ILMI Science Discovery & Innovation Centre - Misk City/Picture12.png",
+  "assets/projects/ILMI Science Discovery & Innovation Centre - Misk City/Picture13.png",
+  "assets/projects/ILMI Science Discovery & Innovation Centre - Misk City/Picture14.png",
+  "assets/projects/ILMI Science Discovery & Innovation Centre - Misk CityPicture15.png",
+  "assets/projects/ILMI Science Discovery & Innovation Centre - Misk City/Picture16.png"
   ],
 
   "wadi-safar": [
