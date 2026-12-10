@@ -578,7 +578,7 @@ a {
   margin: 25px 0 40px;
 }
 
-.contact-items {
+/*.contact-items {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 24px;
@@ -608,8 +608,53 @@ a {
 
 .download {
   margin-top: 38px;
+}*/
+css
+.contact-items {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 100%;
 }
 
+.contact-items a,
+.contact-items div {
+  color: white;
+  text-decoration: none;
+  border-top: 1px solid #ffffff35;
+  padding-top: 13px;
+  min-width: 0;
+}
+
+.contact-items small {
+  display: block;
+  color: var(--accent);
+  font-size: 9px;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.contact-items strong {
+  font-size: 12px;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.contact-items a:hover {
+  border-top-color: var(--accent);
+}
+
+.contact-items a:hover strong {
+  color: var(--accent);
+}
+
+/* Mobile responsive */
+@media (max-width: 760px) {
+  .contact-items {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
 
 /* =========================================
    12. FOOTER
