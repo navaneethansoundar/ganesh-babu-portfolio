@@ -18,3 +18,67 @@ document.querySelector('.menu-toggle').addEventListener('click',()=>{
 });
 const initial=location.hash.slice(1);
 if(initial && document.getElementById(initial)) showPage(initial);
+
+// =========================================
+// PROJECT IMAGE GALLERY
+// =========================================
+
+const projectImages = {
+  "al-meera": [
+    "assets/projects/Al Meera Outlets/Picture36.jpg",
+    "assets/projects/Al Meera Outlets/Picture37.jpg",
+    "assets/projects/Al Meera Outlets/Picture38.jpg",
+    "assets/projects/Al Meera Outlets/Picture39.jpg",
+    "assets/projects/Al Meera Outlets/Picture40.jpg",
+    "assets/projects/Al Meera Outlets/Picture41.jpg",
+    "assets/projects/Al Meera Outlets/Picture42.jpg"
+  ]
+};
+
+const projectCards = document.querySelectorAll(".project-card");
+const projectGallery = document.getElementById("projectGallery");
+const galleryTitle = document.getElementById("galleryTitle");
+const galleryImages = document.getElementById("galleryImages");
+const closeGallery = document.getElementById("closeGallery");
+
+projectCards.forEach(card => {
+  card.addEventListener("click", () => {
+
+    const projectId = card.dataset.project;
+
+    // Only open projects with assigned photographs
+    if (!projectId || !projectImages[projectId]) return;
+
+    galleryTitle.textContent =
+      card.querySelector("h2").textContent;
+
+    galleryImages.innerHTML = "";
+
+    projectImages[projectId].forEach((imagePath, index) => {
+
+      const image = document.createElement("img");
+
+      image.src = imagePath;
+      image.alt = galleryTitle.textContent + " - Photograph " + (index + 1);
+      image.loading = "lazy";
+
+      galleryImages.appendChild(image);
+
+    });
+
+    projectGallery.classList.add("show");
+
+    projectGallery.scrollIntoView({
+      behavior: "smooth",
+      block: "start"
+    });
+
+  });
+});
+
+// Close gallery
+
+closeGallery.addEventListener("click", () => {
+  projectGallery.classList.remove("show");
+});
+
