@@ -64,12 +64,12 @@ const projectImages = {
 
   "lusail": [
     "assets/projects/Lusail Plaza Tower/Picture1.jpg",
-    "assets/projects/Lusail Plaza Tower/Picture2.jpg",
-    "assets/projects/Lusail Plaza Tower/Picture3.jpg",
-    "assets/projects/Lusail Plaza Tower/Picture4.jpg",
-    "assets/projects/Lusail Plaza Tower/Picture5.jpg",
-    "assets/projects/Lusail Plaza Tower/Picture6.jpg",
-    "assets/projects/Lusail Plaza Tower/Picture7.jpg"
+    "assets/projects/Lusail Plaza Tower/Picture2.png",
+    "assets/projects/Lusail Plaza Tower/Picture3.png",
+    "assets/projects/Lusail Plaza Tower/Picture4.png",
+    "assets/projects/Lusail Plaza Tower/Screenshot 2025-07-21 094342.jpg",
+    "assets/projects/Lusail Plaza Tower/Screenshot 2025-07-21 094405.jpg",
+    "assets/projects/Lusail Plaza Tower/Screenshot 2025-07-21 094430.jpg"
   ],
 
   "ilmi": [
