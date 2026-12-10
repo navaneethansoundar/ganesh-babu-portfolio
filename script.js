@@ -35,33 +35,31 @@ const projectImages = {
   ],
 
   "al-thumama": [
-    "assets/projects/Al Thumama Stadium/Picture1.jpg",
-    "assets/projects/Al Thumama Stadium/Picture2.jpg",
-    "assets/projects/Al Thumama Stadium/Picture3.jpg",
-    "assets/projects/Al Thumama Stadium/Picture4.jpg",
-    "assets/projects/Al Thumama Stadium/Picture5.jpg",
-    "assets/projects/Al Thumama Stadium/Picture6.jpg",
-    "assets/projects/Al Thumama Stadium/Picture7.jpg"
+  "assets/projects/Al Thumama Stadium/Picture29.png",
+  "assets/projects/Al Thumama Stadium/Picture30.png",
+  "assets/projects/Al Thumama Stadium/Picture31.png",
+  "assets/projects/Al Thumama Stadium/Picture32.png",
+  "assets/projects/Al Thumama Stadium/Picture33.png",
+  "assets/projects/Al Thumama Stadium/Picture34.png",
+  "assets/projects/Al Thumama Stadium/Picture35.png"
   ],
 
   "kafd": [
-    "assets/projects/King Abdullah Financial District/Picture1.jpg",
-    "assets/projects/King Abdullah Financial District/Picture2.jpg",
-    "assets/projects/King Abdullah Financial District/Picture3.jpg",
-    "assets/projects/King Abdullah Financial District/Picture4.jpg",
-    "assets/projects/King Abdullah Financial District/Picture5.jpg",
-    "assets/projects/King Abdullah Financial District/Picture6.jpg",
-    "assets/projects/King Abdullah Financial District/Picture7.jpg"
+  "assets/projects/King Abdullah Financial District/Picture24.png",
+  "assets/projects/King Abdullah Financial District/Picture25.png",
+  "assets/projects/King Abdullah Financial District/Picture26.png",
+  "assets/projects/King Abdullah Financial District/Picture27.png",
+  "assets/projects/King Abdullah Financial District/Picture28.png"
   ],
 
   "kingdom-centre": [
-    "assets/projects/Kingdom Centre/Picture1.jpg",
-    "assets/projects/Kingdom Centre/Picture2.jpg",
-    "assets/projects/Kingdom Centre/Picture3.jpg",
-    "assets/projects/Kingdom Centre/Picture4.jpg",
-    "assets/projects/Kingdom Centre/Picture5.jpg",
-    "assets/projects/Kingdom Centre/Picture6.jpg",
-    "assets/projects/Kingdom Centre/Picture7.jpg"
+  "assets/projects/Kingdom Centre/Picture17.png",
+  "assets/projects/Kingdom Centre/Picture18.png",
+  "assets/projects/Kingdom Centre/Picture19.png",
+  "assets/projects/Kingdom Centre/Picture20.png",
+  "assets/projects/Kingdom Centre/Picture21.png",
+  "assets/projects/Kingdom Centre/Picture22.png",
+  "assets/projects/Kingdom Centre/Picture23.png"
   ],
 
   "lusail": [
@@ -75,23 +73,21 @@ const projectImages = {
   ],
 
   "ilmi": [
-    "assets/projects/ILMI Science Discovery & Innovation Centre/Picture1.jpg",
-    "assets/projects/ILMI Science Discovery & Innovation Centre/Picture2.jpg",
-    "assets/projects/ILMI Science Discovery & Innovation Centre/Picture3.jpg",
-    "assets/projects/ILMI Science Discovery & Innovation Centre/Picture4.jpg",
-    "assets/projects/ILMI Science Discovery & Innovation Centre/Picture5.jpg",
-    "assets/projects/ILMI Science Discovery & Innovation Centre/Picture6.jpg",
-    "assets/projects/ILMI Science Discovery & Innovation Centre/Picture7.jpg"
+  "assets/projects/ILMI Science Discovery & Innovation Centre/Picture11.png",
+  "assets/projects/ILMI Science Discovery & Innovation Centre/Picture12.png",
+  "assets/projects/ILMI Science Discovery & Innovation Centre/Picture13.png",
+  "assets/projects/ILMI Science Discovery & Innovation Centre/Picture14.png",
+  "assets/projects/ILMI Science Discovery & Innovation Centre/Picture15.png",
+  "assets/projects/ILMI Science Discovery & Innovation Centre/Picture16.png"
   ],
 
   "wadi-safar": [
-    "assets/projects/Wadi Safar Public Realm - Diriyah Company/Picture1.jpg",
-    "assets/projects/Wadi Safar Public Realm - Diriyah Company/Picture2.jpg",
-    "assets/projects/Wadi Safar Public Realm - Diriyah Company/Picture3.jpg",
-    "assets/projects/Wadi Safar Public Realm - Diriyah Company/Picture4.jpg",
-    "assets/projects/Wadi Safar Public Realm - Diriyah Company/Picture5.jpg",
-    "assets/projects/Wadi Safar Public Realm - Diriyah Company/Picture6.jpg",
-    "assets/projects/Wadi Safar Public Realm - Diriyah Company/Picture7.jpg"
+  "assets/projects/Wadi Safar Public Realm - Diriyah Company/Picture5.png",
+  "assets/projects/Wadi Safar Public Realm - Diriyah Company/Picture6.png",
+  "assets/projects/Wadi Safar Public Realm - Diriyah Company/Picture7.png",
+  "assets/projects/Wadi Safar Public Realm - Diriyah Company/Picture8.png",
+  "assets/projects/Wadi Safar Public Realm - Diriyah Company/Picture9.png",
+  "assets/projects/Wadi Safar Public Realm - Diriyah Company/Picture10.png"
   ]
 
 };
